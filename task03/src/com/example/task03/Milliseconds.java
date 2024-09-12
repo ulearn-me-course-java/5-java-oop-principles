@@ -1,28 +1,41 @@
 package com.example.task03;
 
+import java.math.BigDecimal;
+
 /**
  * Интервал в миллисекундах
  */
-public class Milliseconds implements TimeUnit {
-
+public class Milliseconds implements TimeUnit
+{
     private final long amount;
 
-    public Milliseconds(long amount) {
+    public Milliseconds(long amount)
+    {
         this.amount = amount;
     }
 
     @Override
-    public long toMillis() {
+    public long toMillis()
+    {
         return amount;
     }
 
     @Override
-    public long toSeconds() {
-        return amount / 1000;
+    public long toSeconds()
+    {
+
+        return Math.round(amount / 1000.0);
     }
 
     @Override
-    public long toMinutes() {
-        return amount / 1000 * 60;
+    public long toMinutes()
+    {
+        return Math.round(amount / 60000.0);
+    }
+
+    @Override
+    public long toHours()
+    {
+        return Math.round(amount / 360000.0);
     }
 }
