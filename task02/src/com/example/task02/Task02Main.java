@@ -17,5 +17,14 @@ public class Task02Main {
         System.out.println(bill);
         bill.add(ITEM3, 3);
         System.out.println(bill);
+
+        DiscountBill discountBill = new DiscountBill(0.2555);
+        discountBill.add(ITEM1, 10);
+        discountBill.add(ITEM3, 3);
+        discountBill.add(ITEM6, 1);
+        System.out.println(discountBill);
+        System.out.println("Discount: " + discountBill.getDiscount());
+        System.out.println("Formatted discount: " + discountBill.formatDiscount());
+        System.out.println("Absolute discount: " + discountBill.getAbsoluteDiscount());
     }
 }
