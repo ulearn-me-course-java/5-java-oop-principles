@@ -5,24 +5,20 @@ package com.example.task03;
  */
 public class Milliseconds implements TimeUnit {
 
-    private final long amount;
+    private final long Milliseconds;
 
-    public Milliseconds(long amount) {
-        this.amount = amount;
-    }
-
-    @Override
-    public long toMillis() {
-        return amount;
-    }
+    public Milliseconds(long milliseconds) {
+        this.Milliseconds = milliseconds;}
 
     @Override
-    public long toSeconds() {
-        return amount / 1000;
-    }
+    public long toMillis() { return Milliseconds; }
 
     @Override
-    public long toMinutes() {
-        return amount / 1000 * 60;
-    }
+    public long toSeconds() { return Math.round(Milliseconds / 1000f); }
+
+    @Override
+    public long toMinutes() { return Math.round(Milliseconds / (float)(1000 * 60)); }
+
+    @Override
+    public long toHours() { return Math.round(Milliseconds / (float)(1000 * 3600)); }
 }
