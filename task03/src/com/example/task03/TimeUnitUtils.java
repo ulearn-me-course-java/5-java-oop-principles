@@ -1,5 +1,7 @@
 package com.example.task03;
 
+import sun.net.www.http.Hurryable;
+
 /**
  * Класс, в котором собраны методы для работы с {@link TimeUnit}
  */
@@ -24,4 +26,5 @@ public class TimeUnitUtils {
     public static Seconds toSeconds(Milliseconds millis) {
         return new Seconds(millis.toSeconds());
     }
+
 }
