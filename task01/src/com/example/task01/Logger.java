@@ -9,9 +9,19 @@ public class Logger {
     private final String name;
     private Level currentLevel = Level.DEBUG;
     private final SimpleDateFormat formatter = new SimpleDateFormat("yyyy.MM.dd HH:mm:ss");
-    public String getName() { return name; }
-    public Level getLevel() { return currentLevel; }
-    public void setLevel(Level level) { currentLevel = level; }
+
+    public String getName() {
+        return name;
+    }
+
+    public Level getLevel() {
+        return currentLevel;
+    }
+
+    public void setLevel(Level level) {
+        currentLevel = level;
+    }
+
     public Logger(String name) {
         this.name = name;
         loggers.put(name, this);
