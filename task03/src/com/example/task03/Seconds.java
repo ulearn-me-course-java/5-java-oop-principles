@@ -23,6 +23,11 @@ public class Seconds implements TimeUnit {
 
     @Override
     public long toMinutes() {
-        return Math.round(amount / 60);
+        return (amount + 30) / 60;
+    }
+
+    @Override
+    public long getHours() {
+        return (amount + 1800) / 3600;
     }
 }
