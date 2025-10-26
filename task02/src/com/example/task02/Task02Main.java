@@ -15,7 +15,15 @@ public class Task02Main {
         bill.add(ITEM3, 3);
         bill.add(ITEM6, 1);
         System.out.println(bill);
-        bill.add(ITEM3, 3);
-        System.out.println(bill);
+
+        System.out.println("\n");
+
+        DiscountBill dBill = new DiscountBill(30);
+        dBill.add(ITEM1, 10);
+        dBill.add(ITEM3, 3);
+        dBill.add(ITEM6, 1);
+        System.out.println(dBill);
+        System.out.println("Значение скидки: " + dBill.getDiscount());
+        System.out.println("Выгода: " + dBill.getBenefit());
     }
 }
