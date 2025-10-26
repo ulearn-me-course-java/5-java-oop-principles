@@ -24,4 +24,24 @@ public class TimeUnitUtils {
     public static Seconds toSeconds(Milliseconds millis) {
         return new Seconds(millis.toSeconds());
     }
+
+    /**
+     * Конвертирует интервал в миллисекундах в интервал в минутах
+     *
+     * @param millis интервал в миллисекундах
+     * @return интервал в минутах
+     */
+    public static Minutes toMinutes(Milliseconds millis) {
+        return new Minutes(millis.toMinutes());
+    }
+
+    /**
+     * Конвертирует интервал в миллисекундах в интервал в часах
+     *
+     * @param millis интервал в миллисекундах
+     * @return интервал в часах
+     */
+    public static Hours toHours(Milliseconds millis) {
+        return new Hours(millis.toHours());
+    }
 }
