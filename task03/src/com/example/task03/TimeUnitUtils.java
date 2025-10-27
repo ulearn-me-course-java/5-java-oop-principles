@@ -24,4 +24,12 @@ public class TimeUnitUtils {
     public static Seconds toSeconds(Milliseconds millis) {
         return new Seconds(millis.toSeconds());
     }
+
+    // Из миллисекунд в минуты
+    public static Minutes millToMinutes(Milliseconds millis){
+        return new Minutes(millis.toMinutes());
+    }
+
+    // из секунд в минуты
+
 }
