@@ -27,5 +27,7 @@ public interface TimeUnit {
      * @return количество минут в текущем интервале
      */
     long toMinutes();
+    /** Возвращает количество часов в текущем интервале */
+    long toHours();
 
 }
