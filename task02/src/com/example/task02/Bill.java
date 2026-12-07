@@ -36,8 +36,8 @@ public class Bill {
      */
     public long getPrice() {
         long price = 0;
-        for (BillItem item: items) {
-            price += item.item.getPrice() * item.amount;
+        for (BillItem billItem: items) {
+            price += billItem.item.getPrice() * billItem.amount;
         }
         return price;
     }
@@ -45,8 +45,8 @@ public class Bill {
     @Override
     public String toString() {
         StringBuilder sb = new StringBuilder("Счет к оплате\n");
-        for(BillItem item : items) {
-            sb.append(item.item.getName()).append('(').append(item.amount).append(')');
+        for(BillItem billItem : items) {
+            sb.append(billItem.item.getName()).append('(').append(billItem.amount).append(')');
             sb.append('\n');
         }
         sb.append("Сумма к оплате: ").append(getPrice());
