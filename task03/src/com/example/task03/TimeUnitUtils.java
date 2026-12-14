@@ -1,27 +1,63 @@
 package com.example.task03;
 
+import java.util.Objects;
+
 /**
  * Класс, в котором собраны методы для работы с {@link TimeUnit}
  */
-public class TimeUnitUtils {
+public final class TimeUnitUtils {
 
     /**
-     * Конвертирует интервал в секундах в интервал в миллисекундах
-     *
-     * @param seconds интервал в секундах
-     * @return интервал в миллисекундах
+     * Приватный конструктор для предотвращения создания экземпляров утилитного класса.
      */
-    public static Milliseconds toMillis(Seconds seconds) {
-        return new Milliseconds(seconds.toMillis());
+    private TimeUnitUtils() {
     }
 
     /**
-     * Конвертирует интервал в миллисекундах в интервал в секундах
+     * Конвертирует произвольный временной интервал в миллисекунды.
      *
-     * @param millis интервал в миллисекундах
-     * @return интервал в секундах
+     * @param unit исходный временной интервал
+     * @return интервал в миллисекундах
+     * @throws NullPointerException если {@code unit} равен {@code null}
      */
-    public static Seconds toSeconds(Milliseconds millis) {
-        return new Seconds(millis.toSeconds());
+    public static Milliseconds toMillis(TimeUnit unit) {
+        Objects.requireNonNull(unit, "TimeUnit must not be null");
+        return new Milliseconds(unit.toMillis());
+    }
+
+    /**
+     * Конвертирует произвольный временной интервал в секунды.
+     *
+     * @param unit исходный временной интервал
+     * @return интервал в секундах
+     * @throws NullPointerException если {@code unit} равен {@code null}
+     */
+    public static Seconds toSeconds(TimeUnit unit) {
+        Objects.requireNonNull(unit, "TimeUnit must not be null");
+        return new Seconds(unit.toSeconds());
+    }
+
+    /**
+     * Конвертирует произвольный временной интервал в минуты.
+     *
+     * @param unit исходный временной интервал
+     * @return интервал в минутах
+     * @throws NullPointerException если {@code unit} равен {@code null}
+     */
+    public static Minutes toMinutes(TimeUnit unit) {
+        Objects.requireNonNull(unit, "TimeUnit must not be null");
+        return new Minutes(unit.toMinutes());
+    }
+
+    /**
+     * Конвертирует произвольный временной интервал в часы.
+     *
+     * @param unit исходный временной интервал
+     * @return интервал в часах
+     * @throws NullPointerException если {@code unit} равен {@code null}
+     */
+    public static Hours toHours(TimeUnit unit) {
+        Objects.requireNonNull(unit, "TimeUnit must not be null");
+        return new Hours(unit.getHours());
     }
 }
